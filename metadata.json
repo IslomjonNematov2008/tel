@@ -1,0 +1,6 @@
+{
+  "name": "FONIX — Online Telefon Bozori",
+  "description": "O'zbekistondagi zamonaviy smartfonlar va aksessuarlar onlayn do'koni. Interaktiv katalog, tezkor onlayn buyurtma, real vaqtda Telegram kanalga yuborish va admin boshqaruv paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
